@@ -1,0 +1,1 @@
+export { AdminInventoryPage as default } from "./AdminPages";

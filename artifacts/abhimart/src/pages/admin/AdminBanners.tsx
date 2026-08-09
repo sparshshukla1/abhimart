@@ -1,0 +1,1 @@
+export { AdminBannersPage as default } from "./AdminPages";

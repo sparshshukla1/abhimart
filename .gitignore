@@ -1,0 +1,14 @@
+dist
+tmp
+out-tsc
+*.tsbuildinfo
+node_modules
+.env.local
+.env.*.local
+coverage
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+npm-debug.log
+yarn-error.log

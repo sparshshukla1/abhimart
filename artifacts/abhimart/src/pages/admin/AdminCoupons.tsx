@@ -1,0 +1,1 @@
+export { AdminCouponsPage as default } from "./AdminPages";

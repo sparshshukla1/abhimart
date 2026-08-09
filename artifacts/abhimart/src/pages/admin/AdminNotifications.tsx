@@ -1,0 +1,1 @@
+export { AdminNotificationsPage as default } from "./AdminPages";

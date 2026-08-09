@@ -1,0 +1,17 @@
+{
+  "name": "abhimart",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node ./scripts/local-dev.mjs",
+    "dev:api": "pnpm --filter @abhimart/api run dev",
+    "dev:web": "pnpm --filter @abhimart/web run dev",
+    "build": "pnpm run typecheck && pnpm -r --if-present run build",
+    "typecheck": "pnpm run typecheck:libs && pnpm -r --filter \"./artifacts/**\" --filter \"./scripts\" --if-present run typecheck",
+    "typecheck:libs": "tsc --build"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.6",
+    "typescript": "~5.9.3"
+  }
+}

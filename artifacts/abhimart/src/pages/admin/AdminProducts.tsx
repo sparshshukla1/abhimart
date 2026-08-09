@@ -1,0 +1,1 @@
+export { AdminProductsPage as default } from "./AdminPages";
