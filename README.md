@@ -1,8 +1,9 @@
+🚀 Live Demo
+🔗 Live Website:https://abhimart-abhimart.vercel.app/
+
 🛒 AbhiMart
 A full-stack grocery e-commerce platform with separate User and Admin functionalities.
 
-🚀 Live Demo
-🔗 Live Website:
 
 👤 User Features
 
